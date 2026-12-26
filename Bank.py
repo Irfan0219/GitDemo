@@ -6,3 +6,17 @@ print(f"Bank name",Bank_name)
 print(f"Bank location",Bank_location)
 print(f"Bank account number",Bank_account_number)
 print(f"Bank holder name",Bank_holder_name)
+class Bank:
+    amount = 0
+    def __init__(self,withdraw):
+        self.withdraw = withdraw
+    def withdraw_amount(self):
+        if self.withdraw <= Bank.amount:
+            Bank.amount -= self.withdraw
+            print(f"Withdrawn amount: {self.withdraw}")
+            print(f"Remaining balance: {Bank.amount}")
+        else:
+            print("Insufficient balance")
+
+sbi = Bank(50000)
+sbi.withdraw_amount()
