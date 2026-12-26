@@ -17,6 +17,7 @@ class Bank:
             print(f"Remaining balance: {Bank.amount}")
         else:
             print("Insufficient balance")
+
     def deposit_amount(self,deposit):
         if deposit > 0:
             Bank.amount += deposit
@@ -24,6 +25,9 @@ class Bank:
             print(f"Updated balance: {Bank.amount}")
         else:
             print("Invalid deposit amount")
+
+
+
 sbi = Bank(50000)
 sbi.deposit_amount(1000000)
 sbi.withdraw_amount()
