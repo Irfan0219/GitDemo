@@ -25,9 +25,17 @@ class Bank:
             print(f"Updated balance: {Bank.amount}")
         else:
             print("Invalid deposit amount")
+    def refund_amount(self,refund):
+        if refund > 0:
+            Bank.amount += refund
+            print(f"Refunded amount: {refund}")
+            print(f"Updated balance: {Bank.amount}")
+        else:
+            print("Invalid refund amount")            
 
 
 
 sbi = Bank(50000)
 sbi.deposit_amount(1000000)
 sbi.withdraw_amount()
+sbi.refund_amount(20000)
